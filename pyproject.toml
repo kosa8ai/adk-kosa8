@@ -27,7 +27,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://kosa8.com"
-Documentation = "https://docs.kosa8.com/guides/google-adk.html"
+Documentation = "https://docs.kosa8.com/guides/google-adk/"
 Repository = "https://github.com/kosa8ai/adk-kosa8"
 Issues = "https://github.com/kosa8ai/adk-kosa8/issues"
 
