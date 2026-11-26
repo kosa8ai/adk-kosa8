@@ -7,13 +7,9 @@ Run the code a [Google Agent Development Kit (ADK)](https://adk.dev) agent write
 
 ## Install
 
-`adk-kosa8` is not on PyPI yet. Until it is, install it from GitHub:
-
 ```bash
-pip install "adk-kosa8 @ git+https://github.com/kosa8ai/adk-kosa8"
+pip install adk-kosa8
 ```
-
-Once it is published, this becomes `pip install adk-kosa8`.
 
 It needs Python 3.11 or newer and installs `google-adk[mcp]` 2.x and the `kosa8` SDK.
 
