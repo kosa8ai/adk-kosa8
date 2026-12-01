@@ -1,5 +1,7 @@
 # adk-kosa8
 
+**[kosa8](https://kosa8.com): Zero Trust cybersecurity infrastructure for AI agents.** Every agent sealed in its own microVM. Every action verified and recorded.
+
 Run the code a [Google Agent Development Kit (ADK)](https://adk.dev) agent writes in a [kosa8 Cloud](https://kosa8.com) sandbox instead of on your machine.
 
 - **`Kosa8CodeExecutor`** is an ADK code executor (`BaseCodeExecutor`). Give it to an `LlmAgent` as `code_executor=`, and each Python block the model writes runs in a kosa8 sandbox. You get stdout, stderr, the exit code and output files (saved as ADK artifacts).
