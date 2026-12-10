@@ -15,7 +15,7 @@ pip install adk-kosa8
 
 It needs Python 3.11 or newer and installs `google-adk[mcp]` 2.x and the `kosa8` SDK.
 
-Set `KOSA8_API_KEY` to a kosa8 Cloud API key (create one at [app.kosa8.com](https://app.kosa8.com)), or run `kosa8 login` once. The Starter plan is free with no card and includes $10 of one-time kosa8 Cloud usage. Paid plans start at $29 a month ([pricing](https://kosa8.com/pricing/)).
+Set `KOSA8_API_KEY` to a kosa8 Cloud API key (create one at [app.kosa8.com](https://app.kosa8.com)), or run `kosa8 login` once. The Starter plan is free with no card; [pricing](https://kosa8.com/pricing/) lists what it includes. Paid plans start at $29 a month.
 
 ## Quick start: a code executor
 
