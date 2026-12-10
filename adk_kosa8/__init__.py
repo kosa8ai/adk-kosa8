@@ -9,7 +9,7 @@
 from ._executor import DEFAULT_TEMPLATE, TIMEOUT_EXIT_CODE, Kosa8CodeExecutor, SandboxScope
 from ._mcp import DEFAULT_MCP_URL, SANDBOX_TOOLS, kosa8_mcp_toolset, resolve_api_key
 
-__version__ = '0.1.1'
+__version__ = '0.1.2'
 
 __all__ = [
     'DEFAULT_MCP_URL',

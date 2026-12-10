@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 - 2026-12-09
+
+- README: kosa8 Cloud needs a paid plan; the README links the pricing page and no longer mentions a free Starter plan or an allowance. No code changes.
+
 ## 0.1.1 - 2026-12-09
 
 - README: install from PyPI, Zero Trust tagline and current pricing (Starter free, no card). No code changes.
