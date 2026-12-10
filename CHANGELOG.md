@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 - 2026-12-09
+
+- README: install from PyPI, Zero Trust tagline and current pricing (Starter free, no card). No code changes.
+
 ## 0.1.0
 
 - First release. `Kosa8CodeExecutor` (ADK `BaseCodeExecutor`): one sandbox per ADK session, per executor or per code block; template, size, region, egress allow-list, timeout, lifetime, env and labels; stdout, stderr, exit code and output files as ADK artifacts; input files; a timeout gives exit code 124; `stateful=True` keeps Python variables through kosa8's code interpreter; a deleted sandbox is replaced once; `close()` deletes every sandbox the executor made.
